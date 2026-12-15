@@ -1,0 +1,21 @@
+{
+  "name": "mern-cloudpulse",
+  "version": "1.0.0",
+  "description": "Backend API for CloudPulse",
+  "keywords": [],
+  "license": "ISC",
+  "author": "MUKESH K",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4",
+    "nodemon": "^3.1.14"
+  },
+  "devDependencies": {}
+}
